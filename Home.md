@@ -20,7 +20,9 @@
 ### 1. Preparing the hardware
 I've removed the USB-A and the RS485 A/B terminal from the RS485 adapter
 
-<img src="https://github.com/siether/Project-Solis2MQTT/blob/main/img/RS485pre.webp" width="150">
+<img src="https://github.com/siether/Project-Solis2MQTT/blob/main/img/RS485pre.webp" width="150"> ------>
+<img src="https://github.com/siether/Project-Solis2MQTT/blob/main/img/sticknoshell.jpg" width="150">
+
 
 Soldering:
 I've made a connection to the Raspberry Pi exposed contacts (4 wires)
