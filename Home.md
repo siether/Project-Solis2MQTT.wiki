@@ -15,3 +15,6 @@
     <td><img src="https://github.com/siether/Project-Solis2MQTT/blob/main/img/case.jpg" width="150"></td>
   </tr>
 </table>
+
+## Work to do
+1. Preparing the hardware
