@@ -12,6 +12,6 @@ Components:
   </tr>
   <tr>
     <td>3D printed case (Optional)</td>
-    <td><img src="https://github.com/siether/Project-Solis2MQTT/blob/main/img/elegoo-neptune-4-pro.jpg" width="150"></td>
+    <td><img src="https://github.com/siether/Project-Solis2MQTT/blob/main/img/case.jpg" width="150"></td>
   </tr>
 </table>
