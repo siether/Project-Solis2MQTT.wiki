@@ -1,8 +1,17 @@
 Welcome to the Project-Solis2MQTT wiki!
 
 Components:
-Raspberry Pi Zero 2 W
-<img src="https://raw.githubusercontent.com/siether/Project-Solis2MQTT/main/img/zero2-hero.webp" width="200">
-
-RS485 to USB adapter
-<img src="https://raw.githubusercontent.com/siether/Project-Solis2MQTT/main/img/rs485.webp" width="150">
+<table>
+  <tr>
+    <td>Raspberry Pi Zero 2 W</td>
+    <td><img src="https://raw.githubusercontent.com/siether/Project-Solis2MQTT/main/img/zero2-hero.webp" width="200"></td>
+  </tr>
+  <tr>
+    <td>RS485 to USB adapter</td>
+    <td><img src="https://raw.githubusercontent.com/siether/Project-Solis2MQTT/main/img/rs485.webp" width="150"></td>
+  </tr>
+  <tr>
+    <td>3D printed case (Optional)</td>
+    <td><img src="https://github.com/siether/Project-Solis2MQTT/blob/main/img/elegoo-neptune-4-pro.jpg" width="150"></td>
+  </tr>
+</table>
