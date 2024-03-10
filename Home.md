@@ -1,6 +1,6 @@
-Welcome to the Project-Solis2MQTT wiki!
+# Welcome to the Project-Solis2MQTT wiki!
 
-Components:
+## Components:
 <table>
   <tr>
     <td>Raspberry Pi Zero 2 W</td>
